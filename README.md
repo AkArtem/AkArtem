@@ -1,16 +1,35 @@
-## Hi there 👋
+<h1 align="center">Hi, I'm Artemiy</h1>
 
-<!--
-**AkArtem/AkArtem** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+- Computer Science(Artificial Intelligence) Student at JKU Linz  
+- Python / Data / ML
+- Looking for internship/job opportunities  
 
-Here are some ideas to get you started:
+## Skills
+- Python
+- SQL
+- Machine Learning
+- Git / GitHub
+- Jupyter Notebook
+## About Me
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I am a motivated Artificial Intelligence student with strong interest in
+Python development, data analytics, and machine learning.
+
+
+## Projects
+AI-powered learning analytics & recommendation system:
+
+🔹 Python, Pandas, SQL, ML  
+🔹 Performance prediction  
+🔹 Study optimization  
+https://github.com/AkArtem/smart-learning-ai
+
+Expense Tracker:
+Personal finance tracker built with Python.
+https://github.com/AkArtem/expense_tracker
+
+
+## Contact
+
+Email: akulichartem2@gmail.com  
+LinkedIn: https://linkedin.com/in/artemiy-akulich-724451349/
