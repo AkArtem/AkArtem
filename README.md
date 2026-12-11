@@ -2,7 +2,7 @@
 
 - AI Bachelor's student at JKU Linz
 - Python / Data / ML
-- Looking for  a Data Analyst / Data Engineer role opportunities (Linz)
+- Looking for a Data Analyst / Data Engineer role opportunities (Linz)
 
 ## Featured Project
 
@@ -16,16 +16,17 @@ interactive multi-page dashboard.
 🔹 [Live Demo](https://football-value-analyzer.streamlit.app/)  
 🔹 [Repository](https://github.com/AkArtem/football_player_value_analyzer)
 
-## Other Projects
+### AI Job-Match Assistant
+Matches real job postings from Austria and Germany to a candidate profile.
+Gemini turns each posting into structured fields, a rule-based filter removes
+jobs that need a higher German level or too many hours, multilingual embeddings
+rank the rest. Gemini explains matching skills and gaps. Evaluated on about
+200 hand-labelled postings against BM25, skill overlap and a random order: all
+beat random, none was clearly best.
 
-**Smart Learning Analytics & Recommendation System:**  Python CLI app for 
-tracking learning sessions with SQLite, ML-based performance analysis, 
-automated testing (PyTest).  
-[Repository](https://github.com/AkArtem/smart_learning_ai)
-
-**Expense Tracker:** Personal finance tracker built with Python.  
-[Repository](https://github.com/AkArtem/expense_tracker)
-
+🔹 Python, Gemini API, Pydantic, Sentence-Transformers, ChromaDB, Streamlit, pytest  
+🔹 [Live Demo](https://ai-job-match-assistant.streamlit.app/)
+🔹 [Repository](https://github.com/AkArtem/ai_job_match_assistant)
 
 ## Skills
 
@@ -34,7 +35,9 @@ automated testing (PyTest).
 - Pandas
 - NumPy
 - Machine Learning
-- Git / GitHub
+- Git / GitHub, GitHub Actions
+- LLM APIs (Gemini), embeddings, ChromaDB
+- Pydantic, pytest
 - Jupyter Notebook
 - Streamlit
 - Scikit-learn
